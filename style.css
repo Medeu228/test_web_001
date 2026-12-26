@@ -1,0 +1,20 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.55 system-ui,sans-serif;color:#2b2226;background:#fbf7f4}
+.wrap{width:min(720px,100% - 32px);margin-inline:auto}
+.demo{margin:0;padding:6px;text-align:center;font-size:13px;background:#2b2226;color:#fff}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{font:600 26px Georgia,serif}
+.hero{padding:56px 24px;text-align:center;border-radius:24px;background:linear-gradient(135deg,#f6dcd6,#efe3f1)}
+h1{font:600 clamp(30px,7vw,46px)/1.15 Georgia,serif;margin:0 0 12px}
+h2{font:600 28px Georgia,serif;margin:48px 0 16px}
+.btn{display:inline-block;border:0;border-radius:999px;padding:14px 26px;background:#9b3f5c;color:#fff;font:600 16px system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn:disabled{opacity:.6}
+.services{list-style:none;padding:0;margin:0}
+.services li{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid #eaded9}
+form{display:grid;gap:14px}
+label{display:grid;gap:4px;font-weight:600}
+input,select{width:100%;padding:12px;border:1px solid #d9c8c2;border-radius:12px;font:inherit;background:#fff}
+.trap{position:absolute;left:-9999px}
+footer{padding:48px 0 24px;font-size:14px;color:#75666c}

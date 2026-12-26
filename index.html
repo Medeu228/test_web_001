@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumi — салон красоты (демо)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="demo">Демо-сайт. Салон вымышленный.</p>
+<header class="wrap nav">
+  <strong class="logo">Lumi</strong>
+  <a class="btn small" href="#booking">Записаться</a>
+</header>
+<main>
+  <section class="hero wrap">
+    <h1>Красота без очередей и лишних звонков</h1>
+    <p>Салон в Алматы. Оставьте заявку, и мы подтвердим время.</p>
+    <a class="btn" href="#booking">Записаться онлайн</a>
+  </section>
+
+  <section class="wrap">
+    <h2>Услуги</h2>
+    <ul class="services">
+      <li><span>Женская стрижка</span><b>от 7 000 ₸</b></li>
+      <li><span>Мужская стрижка</span><b>от 5 000 ₸</b></li>
+      <li><span>Окрашивание</span><b>от 18 000 ₸</b></li>
+      <li><span>Маникюр с покрытием</span><b>от 8 000 ₸</b></li>
+      <li><span>Педикюр</span><b>от 10 000 ₸</b></li>
+      <li><span>Оформление бровей</span><b>от 4 000 ₸</b></li>
+    </ul>
+  </section>
+
+  <section class="wrap" id="booking">
+    <h2>Запись</h2>
+    <form id="form">
+      <label>Имя<input name="name" required maxlength="60" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="20" pattern="[0-9+()\- ]{10,20}" placeholder="+7 7__ ___ __ __" autocomplete="tel"></label>
+      <label>Услуга
+        <select name="service" required>
+          <option value="">Выберите</option>
+          <option>Женская стрижка</option>
+          <option>Мужская стрижка</option>
+          <option>Окрашивание</option>
+          <option>Маникюр с покрытием</option>
+          <option>Педикюр</option>
+          <option>Оформление бровей</option>
+        </select>
+      </label>
+      <label>Дата<input name="date" type="date" required></label>
+      <input class="trap" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn">Отправить заявку</button>
+      <p id="status" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer class="wrap">Алматы, ул. Примерная, 1 · ежедневно 10:00–20:00</footer>
+<script src="script.js"></script>
+</body>
+</html>
